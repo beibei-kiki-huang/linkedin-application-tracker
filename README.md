@@ -1,10 +1,14 @@
-# LinkedIn Compass: Resume Matching + Application Tracking (Product Concept)
+# LinkedIn Compass
+
+**Resume matching & application tracking · Product concept with an interactive prototype**
 
 USC Marshall **MOR 530: Strategic Leadership in Product Management** · Fall 2026 · Team 3: Olivia Wang, Kiki Huang, Lisa Le, Yash Gupta
 
+Original Smart Application Tracker concept and prototype development: Kiki Huang.
+
 **Live prototype:** https://beibei-kiki-huang.github.io/linkedin-application-tracker/
 
-LinkedIn Compass keeps the whole job application in one flow on LinkedIn. You pick the right resume for each job, close skill gaps with AI suggestions you approve, and track every application, including ones submitted on other sites.
+LinkedIn Compass brings resume matching, AI-assisted resume improvement and cross-platform application tracking into one connected job-search experience within LinkedIn Jobs. You pick the right resume for each job, close skill gaps with AI suggestions you approve, and track every application, including ones submitted on company sites.
 
 ## How the project evolved
 
@@ -32,7 +36,7 @@ As a team we also:
 
 - **Original concept:** the Smart Application Tracker idea, the customer interview, and the individual PRD, PR-FAQ, memo and Lean Canvas in [`individual-work/`](individual-work/).
 - **Tracker features in Compass:** cross-platform tracking with opt-in email, review before anything is added, the resume version recorded on each application, and Premium duplicate-application alerts. These became Release 2.
-- **Clickable prototype:** I built the prototype for the combined product with AI coding tools. I wrote the requirements, designed the flows, and tested and revised it based on team feedback. It covers Olivia's resume-matching features and the AI Resume Editor as well as my tracker.
+- **Interactive prototype:** I built the prototype for the combined product with AI coding tools. I owned the product requirements, user flows, UI direction, testing and iteration based on team feedback. It integrates Olivia's resume-matching concept and the team's AI Resume Editor with my original application-tracking concept.
 - **Team deliverables:** co-authored with the team. They are team work, not mine alone.
 
 ## What the prototype shows
@@ -43,9 +47,11 @@ As a team we also:
 | AI Resume Editor (added by the team) | Confirm skills you already have → accept, change or reject each suggested edit → live score preview → save as a new version and apply |
 | Application tracker (my concept) | Easy Apply and external applications tracked with the resume version sent → optional Gmail connection with a consent screen → review suggested updates → Premium "you may have applied elsewhere" alert |
 
-**Limits, stated honestly:**
+**Current prototype vs. proposed product**
+
+The prototype is an interactive concept demo, not a production application. A production version would need a real AI service, resume parsing, secure email integration and validated matching logic.
 - Match scores are a simulated skill-overlap percentage, not a trained model.
-- The AI editor uses only skills and notes the user confirms. There is no live LLM, resume parsing or email backend.
+- The AI editor uses only skills and notes the user confirms. There is no live LLM, resume parsing or email backend; email recognition is simulated.
 - All people, application records and emails in the prototype are fictional.
 - The demo date is fixed at Dec 8, 2026.
 
@@ -53,10 +59,10 @@ As a team we also:
 
 | Path | What it is |
 |---|---|
-| `index.html` | Final clickable prototype (LinkedIn Compass) |
+| `index.html` | Interactive prototype for LinkedIn Compass, served live on [GitHub Pages](https://beibei-kiki-huang.github.io/linkedin-application-tracker/) |
 | `presentation/LinkedIn-Compass-Final-Presentation.pdf` | Final pitch deck (team) |
 | `presentation/LinkedIn-Compass-Final-Presentation.pptx` | Same deck with the embedded prototype demo video and speaker notes |
-| `team-deliverables/LinkedIn-Compass-Report.pdf` | Final report deck (team) |
+| `team-deliverables/LinkedIn-Compass-Report.pdf` | Final report deck with executive summary and appendix (team) |
 | `team-deliverables/LinkedIn-Compass-Report-annotated.pptx` | Report deck with full annotations in the speaker notes |
 | `team-deliverables/Deliverable-1-Lean-Canvas-PRD-Backlog.pdf` | Combined Lean Canvas, PRD, ICE prioritization, roadmap and user stories (team) |
 | `individual-work/` | My individual PRD, PR-FAQ, leadership memo, Lean Canvas, and the first tracker prototype (`application-tracker-prototype.html`) |
