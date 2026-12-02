@@ -8,7 +8,12 @@ Original Smart Application Tracker concept and prototype development: Kiki Huang
 
 **Live prototype:** https://beibei-kiki-huang.github.io/linkedin-application-tracker/
 
-LinkedIn Compass brings resume matching, AI-assisted resume improvement and cross-platform application tracking into one connected job-search experience within LinkedIn Jobs. You pick the right resume for each job, close skill gaps with AI suggestions you approve, and track every application, including ones submitted on company sites.
+| 1. Match | 2. Improve | 3. Track |
+|---|---|---|
+| ![Job page with a 56% resume match score](assets/screenshots/1-match-score.png) | ![AI Resume Editor: confirmed skills raise the match to 89%](assets/screenshots/2-ai-resume-editor.png) | ![Job tracker showing the resume version sent and its match score](assets/screenshots/3-job-tracker.png) |
+| Google Data Analyst: 56% match with *Data Analyst – v1* | Confirmed skills are added; the live preview rises to 89% | Applied with *Data Analyst – v2*; the tracker records the version and score |
+
+LinkedIn Compass brings resume matching, AI-assisted resume improvement and cross-platform application tracking into one connected job-search experience centered on LinkedIn Jobs. Users choose the right resume for each job, improve it through suggestions they approve, and track applications submitted both on LinkedIn and on external company websites.
 
 ## How the project evolved
 
@@ -35,7 +40,7 @@ As a team we also:
 ## My contributions
 
 - **Original concept:** the Smart Application Tracker idea, the customer interview, and the individual PRD, PR-FAQ, memo and Lean Canvas in [`individual-work/`](individual-work/).
-- **Tracker features in Compass:** cross-platform tracking with opt-in email, review before anything is added, the resume version recorded on each application, and Premium duplicate-application alerts. These became Release 2.
+- **Tracker features in Compass:** cross-platform application tracking, optional email integration, user-reviewed status updates, resume-version tracking on each application, and Premium duplicate-application alerts. Email integration, cross-platform tracking and duplicate alerts were scheduled for Release 2.
 - **Interactive prototype:** I built the prototype for the combined product with AI coding tools. I owned the product requirements, user flows, UI direction, testing and iteration based on team feedback. It integrates Olivia's resume-matching concept and the team's AI Resume Editor with my original application-tracking concept.
 - **Team deliverables:** co-authored with the team. They are team work, not mine alone.
 
@@ -51,7 +56,7 @@ As a team we also:
 
 The prototype is an interactive concept demo, not a production application. A production version would need a real AI service, resume parsing, secure email integration and validated matching logic.
 - Match scores are a simulated skill-overlap percentage, not a trained model.
-- The AI editor uses only skills and notes the user confirms. There is no live LLM, resume parsing or email backend; email recognition is simulated.
+- The prototype simulates the AI editing workflow using user-confirmed skills and notes. It does not use a live LLM, perform real resume parsing, or connect to an email backend. Email recognition and match-score calculations are simulated.
 - All people, application records and emails in the prototype are fictional.
 - The demo date is fixed at Dec 8, 2026.
 
@@ -66,6 +71,7 @@ The prototype is an interactive concept demo, not a production application. A pr
 | `team-deliverables/LinkedIn-Compass-Report-annotated.pptx` | Report deck with full annotations in the speaker notes |
 | `team-deliverables/Deliverable-1-Lean-Canvas-PRD-Backlog.pdf` | Combined Lean Canvas, PRD, ICE prioritization, roadmap and user stories (team) |
 | `individual-work/` | My individual PRD, PR-FAQ, leadership memo, Lean Canvas, and the first tracker prototype (`application-tracker-prototype.html`) |
+| `assets/screenshots/` | Prototype screenshots used in this README |
 | `assets/early-concept-duplicate-alert.png` | Week 2 sketch of the duplicate-application alert |
 
 The interviewee's name has been shortened to an initial in the uploaded documents.
