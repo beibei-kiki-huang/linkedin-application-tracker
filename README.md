@@ -1,45 +1,68 @@
-# LinkedIn Smart Application Tracker (Product Concept)
+# LinkedIn Compass: Resume Matching + Application Tracking (Product Concept)
 
-> 🚧 **Status: In progress.** This is a course project for USC Marshall MOR 530 (Product Management), Fall 2026. The final presentation is in December 2026, and this repo will be updated as the work evolves.
+USC Marshall **MOR 530: Strategic Leadership in Product Management** · Fall 2026 · Team 3: Olivia Wang, Kiki Huang, Lisa Le, Yash Gupta
 
 **Live prototype:** https://beibei-kiki-huang.github.io/linkedin-application-tracker/
 
-## The problem
-Job seekers apply across LinkedIn, company career sites, Indeed, Handshake, and other platforms. Application history ends up scattered across inboxes and half-maintained spreadsheets. People lose track of what they applied to, where each application stands, and whether a role they're looking at is one they've already submitted.
+LinkedIn Compass keeps the whole job application in one flow on LinkedIn. You pick the right resume for each job, close skill gaps with AI suggestions you approve, and track every application, including ones submitted on other sites.
 
-Customer discovery started with a user interview. The interviewee applied across 4+ channels, kept an Excel tracker he rarely updated, and was hesitant about connecting his email because of privacy concerns.
+## How the project evolved
 
-## The concept
-A tracker built into LinkedIn that organizes applications across platforms:
-- **Free:** an application dashboard with manual records, plus optional Gmail/Outlook integration. The integration detects application, interview, rejection, and offer emails and suggests status updates for the user to review.
-- **Premium:** cross-platform duplicate alerts. While browsing LinkedIn, the user sees *"You may have applied to this job on another website."* Each alert shows the earlier record, can be dismissed, and offers "Report incorrect match."
-- **Privacy first:** email connection is optional and limited to job-related messages. Users can disconnect it and delete imported data at any time.
+**1. My individual concept (Sep–Oct 2026): Smart Application Tracker**
 
-## How success would be measured (proposed)
-- Detection and matching quality: share of application emails identified, and email-to-application match accuracy
-- Weekly active use among users who connect email
-- Less time spent on manual tracking and fewer duplicate applications
-- Guardrail: privacy-related disconnect rate
-- Before any paid launch, duplicate alerts must meet high precision and recall bars on labeled test sets
+The project started from my own idea. Job seekers apply on LinkedIn, company career sites, Indeed and Handshake, and they lose track of what they applied to. I interviewed a job seeker who used four or more channels, kept an Excel tracker he rarely updated, and didn't want to give an app access to his Gmail. From that I wrote:
+- a PRD,
+- a PR-FAQ,
+- a leadership memo,
+- a Lean Canvas,
+- and a first clickable prototype.
 
-## What's here
-| File | Description |
+The concept: optional Gmail integration suggests application records and status updates for the user to approve, and Premium shows "you may have applied to this job on another website" alerts.
+
+**2. Team product (Nov 2026): LinkedIn Compass**
+
+The team scored all four members' concepts with ICE. Olivia's resume-matching concept scored 216 and my tracker scored 168. They solve two halves of the same job, so we merged them. Smart Networking and Voice Rooms went to the backlog.
+
+As a team we also:
+- added an AI Resume Editor,
+- moved the email tracker to Release 2 so privacy and accuracy get their own test,
+- and wrote the combined PRD, user stories, roadmap, report and final pitch together.
+
+## My contributions
+
+- **Original concept:** the Smart Application Tracker idea, the customer interview, and the individual PRD, PR-FAQ, memo and Lean Canvas in [`individual-work/`](individual-work/).
+- **Tracker features in Compass:** cross-platform tracking with opt-in email, review before anything is added, the resume version recorded on each application, and Premium duplicate-application alerts. These became Release 2.
+- **Clickable prototype:** I built the prototype for the combined product with AI coding tools. I wrote the requirements, designed the flows, and tested and revised it based on team feedback. It covers Olivia's resume-matching features and the AI Resume Editor as well as my tracker.
+- **Team deliverables:** co-authored with the team. They are team work, not mine alone.
+
+## What the prototype shows
+
+| Area | Flow |
 |---|---|
-| `index.html` | Clickable prototype of the tracker dashboard and email-import flow, built with AI-assisted development |
-| `assets/early-concept-duplicate-alert.png` | Early mockup of the "Looks familiar" duplicate-alert banner on a LinkedIn job page |
+| Resume & match (Olivia's concept) | Resumes labeled by target role → match score on every job → switch resumes → Match Insights (matched vs. missing skills) |
+| AI Resume Editor (added by the team) | Confirm skills you already have → accept, change or reject each suggested edit → live score preview → save as a new version and apply |
+| Application tracker (my concept) | Easy Apply and external applications tracked with the resume version sent → optional Gmail connection with a consent screen → review suggested updates → Premium "you may have applied elsewhere" alert |
 
-## Project work (ongoing)
-- Customer discovery interviews
-- PRD with goals, success metrics, and guardrails
-- PR-FAQ (Working Backwards)
-- Leadership memo recommending a time-boxed discovery phase with go/no-go gates
-- Lean Canvas
-- Clickable prototype ← this repo
+**Limits, stated honestly:**
+- Match scores are a simulated skill-overlap percentage, not a trained model.
+- The AI editor uses only skills and notes the user confirms. There is no live LLM, resume parsing or email backend.
+- All people, application records and emails in the prototype are fictional.
+- The demo date is fixed at Dec 8, 2026.
 
-## Next steps
-- More user interviews, including users unwilling to connect email
-- Usability testing of the prototype against users' current workflow
-- Final presentation (December 2026)
+## What's in this repo
+
+| Path | What it is |
+|---|---|
+| `index.html` | Final clickable prototype (LinkedIn Compass) |
+| `presentation/LinkedIn-Compass-Final-Presentation.pdf` | Final pitch deck (team) |
+| `presentation/LinkedIn-Compass-Final-Presentation.pptx` | Same deck with the embedded prototype demo video and speaker notes |
+| `team-deliverables/LinkedIn-Compass-Report.pdf` | Final report deck (team) |
+| `team-deliverables/LinkedIn-Compass-Report-annotated.pptx` | Report deck with full annotations in the speaker notes |
+| `team-deliverables/Deliverable-1-Lean-Canvas-PRD-Backlog.pdf` | Combined Lean Canvas, PRD, ICE prioritization, roadmap and user stories (team) |
+| `individual-work/` | My individual PRD, PR-FAQ, leadership memo, Lean Canvas, and the first tracker prototype (`application-tracker-prototype.html`) |
+| `assets/early-concept-duplicate-alert.png` | Week 2 sketch of the duplicate-application alert |
+
+The interviewee's name has been shortened to an initial in the uploaded documents.
 
 ---
-*Author: Beibei (Kiki) Huang, M.S. Business Analytics, USC Marshall. This is an independent course concept, not affiliated with or endorsed by LinkedIn. All data in the prototype is fictional.*
+*Course project. Not affiliated with or endorsed by LinkedIn. Company names in the prototype are used only as fictional examples.*
